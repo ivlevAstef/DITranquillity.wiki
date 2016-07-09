@@ -3,7 +3,7 @@ DITranquallity - это небольшая библиотека для внед�
 
 # Оглавление
 
-### [Быстрый старт](https://github.com/ivlevAstef/DITranquillity/wiki/Quick-Start)
+### [Быстрый старт](https://github.com/ivlevAstef/DITranquillity/wiki/Quick-Start-(RU))
 * Структура приложений
 * Добавление DITranquallity в ваш проект
 * Регистрация зависимостей
