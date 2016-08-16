@@ -11,52 +11,54 @@
 
 ## Проверки во время сборки
 Во время сборки проверяются следующие вещи:
-* Нету совпадений имен для одного и тогоже типа. То есть код:
-```Swift
-builder.register(Cat).asName("Felix")...
-builder.register(Cat).asName("Felix")...
-try! builder.build()
-```
-Кинет исключение: **`DIError.MultyRegisterNamesForType(names:, forType:)`**
+* Нету совпадений имен для одного и тогоже типа. К примеру код:
+> ```Swift
+> builder.register(Cat).asName("Felix")...
+> builder.register(Cat).asName("Felix")...
+> try! builder.build()
+> ```
+> Кинет исключение: **`DIError.MultyRegisterNamesForType(names:, forType:)`**  
+***
 
-* Для нескольких регистраций одного и тогоже типа (включая синтаксис использования альтернативных типов), указан не больше одного default-ого. К примеру код: 
-```Swift
-builder.register(Cat).asDefault()...
-builder.register(Cat).asDefault()...
-try! builder.build()
-```
-
-Кинет исключение: **`DIError.MultyRegisterDefault(typeNames:, forType:)`**
+* Для нескольких регистраций одного и тогоже типа (включая синтаксис использования альтернативных типов), указан не больше одного default-ого. К примеру код:
+> ```Swift
+> builder.register(Cat).asDefault()...
+> builder.register(Cat).asDefault()...
+> try! builder.build()
+> ```
+> Кинет исключение: **`DIError.MultyRegisterDefault(typeNames:, forType:)`**
+***
 
 * Для нескольких регистраций одного и тогоже типа (включая синтаксис использования альтернативных типов), указан хотябы один default или они имеют разные имена. К примеру код:
-```Swift
-builder.register(Cat)...
-builder.register(Cat)...
-try! builder.build()
-```
-Кинет исключение: **`DIError.NotSetDefaultForMultyRegisterType(typeNames:,forType:)`**
-При этом надо понимать, что если мы регестрируем один и тотже тип, не указав default-ный, но при этом указав разные имена, то при сборке исключений не будет, но разрешать зависимости надо тогда обязательно по имени. То есть код:
-```Swift
-builder.register(Cat).asName("Felix")...
-builder.register(Cat).asName("Bella")...
-builder.build()
+> ```Swift
+> builder.register(Cat)...
+> builder.register(Cat)...
+> try! builder.build()
+> ```
+> Кинет исключение: **`DIError.NotSetDefaultForMultyRegisterType(typeNames:,forType:)`**
 
-try! scope.resolve(Cat)
-```
-Кинет исключение во время resolve: **`DIError.NotSetDefaultForMultyRegisterType(typeNames:, forType:)`**
+* При этом надо понимать, что если мы регестрируем один и тотже тип, не указав default-ный, но при этом указав разные имена, то при сборке исключений не будет, но разрешать зависимости надо тогда обязательно по имени. К примеру код:
+> ```Swift
+> builder.register(Cat).asName("Felix")...
+> builder.register(Cat).asName("Bella")...
+> builder.build()
+> ...
+> try! scope.resolve(Cat)
+> ```
+> Кинет исключение во время resolve: **`DIError.NotSetDefaultForMultyRegisterType(typeNames:, forType:)`**
+***
 
 * У всех зарегестрированных типов есть хотябы 1 инициализатор. Исключением являются типы с областью видимости PerRequest - для таких типов не обязательно должен присутсвовать инициализиров. К примеру код:
-```Swift
-builder.register(Cat)
-try! builder.build()
-```
-Кинет исключение: DIError.NotSetInitializer(typeName:)
-
-
+> ```Swift
+> builder.register(Cat)
+> try! builder.build()
+> ```  
+> Кинет исключение: **`DIError.NotSetInitializer(typeName:)`**
+***
 
 #### Чего нету
 * Проверки - что альтернативные типы, находятся в тойже иеархии классов, что и основной тип. К примеру код:
-```Swift
-builder.register(Cat).asType(Birds)
-```
-Во время регистрации и сборки, не кинет исключение. Данная ошибка обнаружится, во время разрешения зависимостей, при этом кинет исключение: **`DIError.TypeIncorrect(askableType:, realType:)`**
+> ```Swift
+> builder.register(Cat).asType(Birds)
+> ```  
+> Во время регистрации и сборки, не кинет исключение. Данная ошибка обнаружится, во время разрешения зависимостей, при этом кинет исключение: **`DIError.TypeIncorrect(askableType:, realType:)`**
