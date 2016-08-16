@@ -10,7 +10,7 @@ DITranquallity - это небольшая библиотека для внед�
 * Разрешение зависимостей
 * Что дальше?
 
-### [базовая регистрации зависимостей](https://github.com/ivlevAstef/DITranquillity/wiki/Registration-(RU))
+### [Базовая регистрации зависимостей](https://github.com/ivlevAstef/DITranquillity/wiki/Registration-(RU))
 * Регистрация зависимости
 * Метод инициализации
 * Указание альтернативных типов
