@@ -58,8 +58,6 @@ DITranquallity - это небольшая библиотека для внед�
 * Объявление зависимостей для ViewController
 * Создание Storyboard
 
-### ViewController без Storyboard
-* Объявление зависимостей для ViewController
-* Наследование
+### Assembly (Сборки)
 
 ### Примеры
