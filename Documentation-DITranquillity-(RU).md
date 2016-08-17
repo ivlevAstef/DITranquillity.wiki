@@ -25,7 +25,7 @@ DITranquallity - это небольшая библиотека для внед�
 * Проверки во время сборки
 * Чего нету
 
-### Время жизни
+### [Время жизни](https://github.com/ivlevAstef/DITranquillity/wiki/Timelife-(RU))
 * Стандартное (Default)
 * Одиночки (Single)
 * Область видимости (Scope)
