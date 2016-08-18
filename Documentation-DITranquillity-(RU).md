@@ -26,10 +26,10 @@ DITranquallity - это небольшая библиотека для внед�
 * Чего нету
 
 ### [Время жизни](https://github.com/ivlevAstef/DITranquillity/wiki/Timelife-(RU))
+* Зачем?
 * Стандартное (Default)
 * Одиночки (Single)
 * Область видимости (Scope)
-* Именованная область видимости (MatchingScope)
 * Всегда новый (Dependency)
 * За создание отвечает кто-то другой (Request)
 
@@ -57,7 +57,11 @@ DITranquallity - это небольшая библиотека для внед�
 ### Storyboard
 * Объявление зависимостей для ViewController
 * Создание Storyboard
+* Объявление Single ViewController
 
 ### Assembly (Сборки)
+* Зачем?
+* Как использовать
+* Нюансы
 
 ### Примеры
