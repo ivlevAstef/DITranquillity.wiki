@@ -39,7 +39,7 @@ DITranquallity - это небольшая библиотека для внед�
 * Указание Стандартной (Default) зависимости
 * Регистрация с указанием имени
 
-### (Разрешение зависимостей)[https://github.com/ivlevAstef/DITranquillity/wiki/resolve-(RU)]
+### [Разрешение зависимостей](https://github.com/ivlevAstef/DITranquillity/wiki/resolve-(RU))
 * Разрешение по типу
 * Разрешение по типу и имени
 * Разрешение зависимостей для множественной регистрации
