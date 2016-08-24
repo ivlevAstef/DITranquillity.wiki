@@ -53,16 +53,16 @@ DITranquallity - это небольшая библиотека для внед�
 * Создание модуля
 * Регистрация модуля
 
-### Storyboard
-* Объявление зависимостей для ViewController
-* Создание Storyboard
-* Объявление Single ViewController
-
-### Assembly (Сборки)
+### [Assembly (Сборки)](https://github.com/ivlevAstef/DITranquillity/wiki/Assembly-(RU))
 * Зачем?
 * Как использовать
 * Динамические сборки
 * Нюансы
+
+### Storyboard
+* Объявление зависимостей для ViewController
+* Создание Storyboard
+* Объявление Single ViewController
 
 ### "Идеальная" архитектура приложения
 
