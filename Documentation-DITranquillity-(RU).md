@@ -19,10 +19,10 @@ DITranquallity - это небольшая библиотека для внед�
 * Циклические ссылки
 * Передача параметров
 
-### [Сборка](https://github.com/ivlevAstef/DITranquillity/wiki/Build-(RU))
+### [Создание контейнера](https://github.com/ivlevAstef/DITranquillity/wiki/Build-(RU))
 * Зачем?
-* Процесс сборки
-* Проверки во время сборки
+* Процесс создания
+* Проверки во время создания
 * Чего нету
 
 ### [Время жизни](https://github.com/ivlevAstef/DITranquillity/wiki/Timelife-(RU))
