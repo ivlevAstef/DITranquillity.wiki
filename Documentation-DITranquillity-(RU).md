@@ -59,7 +59,7 @@ DITranquallity - это небольшая библиотека для внед�
 * Динамические сборки
 * Нюансы
 
-### Storyboard
+### [Storyboard](https://github.com/ivlevAstef/DITranquillity/wiki/Storyboard-(RU))
 * Объявление зависимостей для ViewController
 * Создание Storyboard
 * Объявление Single ViewController
