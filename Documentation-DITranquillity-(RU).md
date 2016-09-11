@@ -14,7 +14,7 @@ DITranquallity - это небольшая библиотека для внед�
 * Множественная регистрация - получение нескольких разных объектов по одному типы
 * Специальный "краткий" синтаксис для разрешения зависимостей
 
-# Оглавление
+# Главы
 
 ## [Быстрый старт](https://github.com/ivlevAstef/DITranquillity/wiki/Quick-Start-(RU))
 * Структура приложений
@@ -23,7 +23,7 @@ DITranquallity - это небольшая библиотека для внед�
 * Разрешение зависимостей
 * Что дальше?
 
-### [Базовая регистрации зависимостей](https://github.com/ivlevAstef/DITranquillity/wiki/Registration-(RU))
+## [Базовая регистрации зависимостей](https://github.com/ivlevAstef/DITranquillity/wiki/Registration-(RU))
 * Регистрация зависимости
 * Метод инициализации
 * Указание альтернативных типов
@@ -32,13 +32,13 @@ DITranquallity - это небольшая библиотека для внед�
 * Циклические ссылки
 * Передача параметров
 
-### [Создание контейнера](https://github.com/ivlevAstef/DITranquillity/wiki/Build-(RU))
+## [Создание контейнера](https://github.com/ivlevAstef/DITranquillity/wiki/Build-(RU))
 * Зачем?
 * Процесс создания
 * Проверки во время создания
 * Чего нету
 
-### [Время жизни](https://github.com/ivlevAstef/DITranquillity/wiki/Timelife-(RU))
+## [Время жизни](https://github.com/ivlevAstef/DITranquillity/wiki/Timelife-(RU))
 * Зачем?
 * Стандартное (Default)
 * Одиночки (Single)
@@ -47,12 +47,12 @@ DITranquallity - это небольшая библиотека для внед�
 * Всегда новый (Dependency)
 * За создание отвечает кто-то другой (Request)
 
-### [Регистрация с указанием имени/множественная регистрация](https://github.com/ivlevAstef/DITranquillity/wiki/MultyRegistration-(RU))
+## [Регистрация с указанием имени/множественная регистрация](https://github.com/ivlevAstef/DITranquillity/wiki/MultyRegistration-(RU))
 * Множественная регистрация
 * Указание Стандартной (Default) зависимости
 * Регистрация с указанием имени
 
-### [Разрешение зависимостей](https://github.com/ivlevAstef/DITranquillity/wiki/Resolve-(RU))
+## [Разрешение зависимостей](https://github.com/ivlevAstef/DITranquillity/wiki/Resolve-(RU))
 * Разрешение по типу
 * Разрешение по типу и имени
 * Разрешение зависимостей для множественной регистрации
@@ -61,30 +61,30 @@ DITranquallity - это небольшая библиотека для внед�
 * Проверки во время разрешения зависимостей
 * Сокращенный синтаксис
 
-### [Модули](https://github.com/ivlevAstef/DITranquillity/wiki/Module-(RU))
+## [Модули](https://github.com/ivlevAstef/DITranquillity/wiki/Module-(RU))
 * Что такое модуль?
 * Создание модуля
 * Регистрация модуля
 
-### [Assembly (Сборки)](https://github.com/ivlevAstef/DITranquillity/wiki/Assembly-(RU))
+## [Assembly (Сборки)](https://github.com/ivlevAstef/DITranquillity/wiki/Assembly-(RU))
 * Зачем?
 * Как использовать
 * Динамические сборки
 * Нюансы
 
-### [Storyboard](https://github.com/ivlevAstef/DITranquillity/wiki/Storyboard-(RU))
+## [Storyboard](https://github.com/ivlevAstef/DITranquillity/wiki/Storyboard-(RU))
 * Объявление зависимостей для ViewController
 * Создание Storyboard
 * Другие способы инициализации
 
-### "Идеальная" архитектура приложения
-
-### [Примеры](https://github.com/ivlevAstef/DITranquillity/wiki/Samples-(RU))
+## [Примеры](https://github.com/ivlevAstef/DITranquillity/wiki/Samples-(RU))
 * Chaos
 * Delegate and Observer
 * Big Project
 
-### Планы
+# "Идеальная" архитектура приложения
+
+# Планы
 * Поддержка WatchOS
 * Поддержка MacOS
 * Поддержка swift 3
