@@ -67,6 +67,9 @@ DITranquallity - это небольшая библиотека для внед�
 ### "Идеальная" архитектура приложения
 
 ### Примеры
+* Chaos
+* Delegate And Observer
+* Big Project
 
 ### Планы
 * Поддержка WatchOS
