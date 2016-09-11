@@ -66,9 +66,9 @@ DITranquallity - это небольшая библиотека для внед�
 
 ### "Идеальная" архитектура приложения
 
-### Примеры
+### [Примеры](https://github.com/ivlevAstef/DITranquillity/wiki/Samples-(RU))
 * Chaos
-* Delegate And Observer
+* Delegate and Observer
 * Big Project
 
 ### Планы
